@@ -18,6 +18,7 @@ Gem::Specification.new do |spec|
   repository = "https://github.com/websitescreenshotworld/websitescreenshotworld-ruby"
   spec.metadata = {
     "homepage_uri" => spec.homepage,
+    "documentation_uri" => "https://www.websitescreenshotworld.com/api-documentation/client-libraries",
     "source_code_uri" => repository,
     "changelog_uri" => "#{repository}/blob/main/CHANGELOG.md",
     "bug_tracker_uri" => "#{repository}/issues",
