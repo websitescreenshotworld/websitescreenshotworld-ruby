@@ -78,6 +78,10 @@ module WebsiteScreenshotWorld
   #   @return [Time, nil]
   # @!attribute [r] final_url
   #   @return [String, nil] where the browser ended up, when the page redirected
+  # @!attribute [r] page_title
+  #   @return [String, nil] the page's title, as the browser had it once the page had loaded
+  # @!attribute [r] page_description
+  #   @return [String, nil] the page's description meta tag, or its og:description when it has no other
   # @!attribute [r] media_sha256
   #   @return [String, nil] lowercase hex digest of the file
   # @!attribute [r] download_url
@@ -97,8 +101,8 @@ module WebsiteScreenshotWorld
   #   @return [String] the default set the capture was taken under
   Capture = Data.define(
     :id, :url, :status, :response_type, :media_category, :format, :content_type, :size_bytes, :width, :height,
-    :duration_ms, :page_http_status, :captured_at, :final_url, :media_sha256, :download_url, :expires_at,
-    :page_source, :s3_delivery, :callback_url, :error_code, :spec_version
+    :duration_ms, :page_http_status, :captured_at, :final_url, :page_title, :page_description, :media_sha256,
+    :download_url, :expires_at, :page_source, :s3_delivery, :callback_url, :error_code, :spec_version
   ) do
     include Model::Raw
 
